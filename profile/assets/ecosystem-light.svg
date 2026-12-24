@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="180" viewBox="0 0 880 180" role="img" aria-label="Connected digital workers, coordinated through an intelligent platform">
+ <defs><linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#47b5ff"/><stop offset="1" stop-color="#1462d8"/></linearGradient></defs>
+ <g fill="none" stroke="#aac8e2" stroke-width="2" stroke-linecap="round">
+  <path d="M104 34H200Q221 34 221 55V70Q221 90 241 90H344M104 90H344M104 146H200Q221 146 221 125V110Q221 90 241 90"/>
+  <path d="M536 90H636Q656 90 656 70V55Q656 34 677 34H776M536 90H776M536 90H636Q656 90 656 110V125Q656 146 677 146H776"/>
+  <path d="M440 36V15M440 144V165" stroke-dasharray="3 6"/>
+ </g>
+ <g fill="#eef7ff" stroke="#1976d2" stroke-width="1.5">
+  <rect x="66" y="16" width="46" height="36" rx="12"/><rect x="66" y="72" width="46" height="36" rx="12"/><rect x="66" y="128" width="46" height="36" rx="12"/>
+  <rect x="768" y="16" width="46" height="36" rx="12"/><rect x="768" y="72" width="46" height="36" rx="12"/><rect x="768" y="128" width="46" height="36" rx="12"/>
+ </g>
+ <g stroke="#1976d2" fill="none" stroke-width="2.5" stroke-linecap="round"><path d="m80 32 5 5 11-10M80 86h18m-18 8h12M79 143l6-5 6 5 7-5M781 34h18m-9-9v18M780 90h20m-20 7h14M781 146l8-8 8 8-8 8z"/></g>
+ <circle cx="440" cy="90" r="77" fill="none" stroke="#aac8e2" stroke-width="1" stroke-dasharray="3 8"/><circle cx="440" cy="90" r="58" fill="#eef7ff" stroke="#1976d2" stroke-width="1.5"/>
+ <g fill="none" stroke="url(#blue)" stroke-width="3"><path d="M440 54l31 18v36l-31 18-31-18V72z"/><path d="M409 72l31 18 31-18M440 90v36"/></g>
+ <circle cx="440" cy="13" r="5" fill="#56891e"/><circle cx="440" cy="167" r="5" fill="#6c53c4"/><circle cx="363" cy="90" r="5" fill="#56891e"/><circle cx="517" cy="90" r="5" fill="#6c53c4"/><circle cx="221" cy="90" r="5" fill="#1976d2"/><circle cx="656" cy="90" r="5" fill="#1976d2"/>
+</svg>
