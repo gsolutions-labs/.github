@@ -17,5 +17,4 @@
 ## Leadership
 
 **[Binh Vu](https://github.com/ghostlives)**<br>
-Co-founder, G Solutions<br>
-Software Engineering & AI Agent Systems · Vietnam
+Co-founder, G Solutions
