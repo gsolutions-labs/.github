@@ -16,11 +16,11 @@
 
 ## Featured products
 
-<a href="https://gsols.net/products/g-workforce/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/workforce-card-v1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/workforce-card-v1-light.svg"><img src="assets/workforce-card-v1-light.svg" width="700" alt="G Workforce — Build and coordinate digital workers"></picture></a>
+<a href="https://gsols.net/products/g-workforce/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/workforce-card-v1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/workforce-card-v1-light.svg"><img src="assets/workforce-card-v1-light.svg" width="840" alt="G Workforce — Build and coordinate digital workers"></picture></a>
 
 A modular digital workforce platform, with software engineering as its first use case.
 
-<a href="https://gsols.net/products/g-omni/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/omni-card-v1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/omni-card-v1-light.svg"><img src="assets/omni-card-v1-light.svg" width="700" alt="G Omni — Unified access to AI models"></picture></a>
+<a href="https://gsols.net/products/g-omni/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/omni-card-v1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/omni-card-v1-light.svg"><img src="assets/omni-card-v1-light.svg" width="840" alt="G Omni — Unified access to AI models"></picture></a>
 
 A provider-agnostic AI platform with model access, configuration, policies, and budgets.
 
